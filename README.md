@@ -82,3 +82,52 @@
       Print one integer number — the result of the decreasing n by one k times. It is guaranteed that the result will be positive integer number.
 
     Date Of Completion - August 19, 2026
+
+# 6 - nextRound.cpp    158A
+    "Contestant who earns a score equal to or greater than the k-th place finisher's score will advance to the next round, as long as the contestant earns a positive score..." — an excerpt from contest rules.
+
+    A total of n participants took part in the contest (n ≥ k), and you already know their scores. Calculate how many participants will advance to the next round.
+
+    Input
+        The first line of the input contains two integers n and k (1 ≤ k ≤ n ≤ 50) separated by a single space.
+
+        The second line contains n space-separated integers a1, a2, ..., an (0 ≤ ai ≤ 100), where ai is the score earned by the participant who got the i-th place. The given sequence is non-increasing (that is, for all i from 1 to n - 1 the following condition is fulfilled: ai ≥ ai + 1).
+
+    Output
+        Output the number of participants who advance to the next round.
+
+    Date Of Completion - August 20, 2026
+
+# 7 - dominoPiling.cpp    50A
+    You are given a rectangular board of M × N squares. Also you are given an unlimited number of standard domino pieces of 2 × 1 squares. You are allowed to rotate the pieces. You are asked to place as many dominoes as possible on the board so as to meet the following conditions:
+
+    1. Each domino completely covers two squares.
+
+    2. No two dominoes overlap.
+
+    3. Each domino lies entirely inside the board. It is allowed to touch the edges of the board.
+
+    Find the maximum number of dominoes, which can be placed under these restrictions.
+
+    Input
+        In a single line you are given two integers M and N — board sizes in squares (1 ≤ M ≤ N ≤ 16).
+
+    Output
+        Output one number — the maximal number of dominoes, which can be placed.
+
+    Date Of Completion - August 21, 2026
+
+# 8 - beautifulMatrix.cpp    263A
+    You've got a 5 × 5 matrix, consisting of 24 zeroes and a single number one. Let's index the matrix rows by numbers from 1 to 5 from top to bottom, let's index the matrix columns by numbers from 1 to 5 from left to right. In one move, you are allowed to apply one of the two following transformations to the matrix:
+
+    Swap two neighboring matrix rows, that is, rows with indexes i and i + 1 for some integer i (1 ≤ i < 5).
+    Swap two neighboring matrix columns, that is, columns with indexes j and j + 1 for some integer j (1 ≤ j < 5).
+    You think that a matrix looks beautiful, if the single number one of the matrix is located in its middle (in the cell that is on the intersection of the third row and the third column). Count the minimum number of moves needed to make the matrix beautiful.
+
+    Input
+        The input consists of five lines, each line contains five integers: the j-th integer in the i-th line of the input represents the element of the matrix that is located on the intersection of the i-th row and the j-th column. It is guaranteed that the matrix consists of 24 zeroes and a single number one.
+
+    Output
+        Print a single integer — the minimum number of moves needed to make the matrix beautiful.
+
+    Date Of Completion - August 21, 2026
