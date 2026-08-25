@@ -184,3 +184,44 @@
         Output the given word after capitalization.
 
     Date Of Completion - August 24, 2026
+
+# 13 - bearAndBigBrother.cpp    791A
+    Bear Limak wants to become the largest of bears, or at least to become larger than his brother Bob.
+
+    Right now, Limak and Bob weigh a and b respectively. It's guaranteed that Limak's weight is smaller than or equal to his brother's weight.
+
+    Limak eats a lot and his weight is tripled after every year, while Bob's weight is doubled after every year.
+
+    After how many full years will Limak become strictly larger (strictly heavier) than Bob?
+
+    Input
+        The only line of the input contains two integers a and b (1 ≤ a ≤ b ≤ 10) — the weight of Limak and the weight of Bob respectively.
+
+    Output
+        Print one integer, denoting the integer number of years after which Limak will become strictly larger than Bob.
+
+    Date Of Completion - August 25, 2026
+
+# 14 - elephant.cpp    617A
+    An elephant decided to visit his friend. It turned out that the elephant's house is located at point 0 and his friend's house is located at point x(x > 0) of the coordinate line. In one step the elephant can move 1, 2, 3, 4 or 5 positions forward. Determine, what is the minimum number of steps he need to make in order to get to his friend's house.
+
+    Input
+        The first line of the input contains an integer x (1 ≤ x ≤ 1 000 000) — The coordinate of the friend's house.
+
+    Output
+        Print the minimum number of steps that elephant needs to make to get from point 0 to point x
+
+    Date Of Completion - August 25, 2026
+
+# 15 - stonesOnTheTable.cpp    266A
+    There are n stones on the table in a row, each of them can be red, green or blue. Count the minimum number of stones to take from the table so that any two neighboring stones had different colors. Stones in a row are considered neighboring if there are no other stones between them.
+
+    Input
+        The first line contains integer n (1 ≤ n ≤ 50) — the number of stones on the table.
+
+        The next line contains string s, which represents the colors of the stones. We'll consider the stones in the row numbered from 1 to n from left to right. Then the i-th character s equals "R", if the i-th stone is red, "G", if it's green and "B", if it's blue.
+
+    Output
+        Print a single integer — the answer to the problem.
+
+    Date Of Completion - August 25, 2026
