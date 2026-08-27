@@ -225,3 +225,42 @@
         Print a single integer — the answer to the problem.
 
     Date Of Completion - August 25, 2026
+
+# 16 - soldierAndBananas.cpp    546A
+    A soldier wants to buy w bananas in the shop. He has to pay k dollars for the first banana, 2k dollars for the second one and so on (in other words, he has to pay i·k dollars for the i-th banana).
+
+    He has n dollars. How many dollars does he have to borrow from his friend soldier to buy w bananas?
+
+    Input
+        The first line contains three positive integers k, n, w (1  ≤  k, w  ≤  1000, 0 ≤ n ≤ 109), the cost of the first banana, initial number of dollars the soldier has and number of bananas he wants.
+
+    Output
+        Output one integer — the amount of dollars that the soldier must borrow from his friend. If he doesn't have to borrow money, output 0.
+
+    Date Of Completion - August 26, 2026
+
+# 17 - word.cpp    59A
+    Vasya is very upset that many people on the Net mix uppercase and lowercase letters in one word. That's why he decided to invent an extension for his favorite browser that would change the letters' register in every word so that it either only consisted of lowercase letters or, vice versa, only of uppercase ones. At that as little as possible letters should be changed in the word. For example, the word HoUse must be replaced with house, and the word ViP — with VIP. If a word contains an equal number of uppercase and lowercase letters, you should replace all the letters with lowercase ones. For example, maTRIx should be replaced by matrix. Your task is to use the given method on one given word.
+
+    Input
+        The first line contains a word s — it consists of uppercase and lowercase Latin letters and possesses the length from 1 to 100.
+
+    Output
+        Print the corrected word s. If the given word s has strictly more uppercase letters, make the word written in the uppercase register, otherwise - in the lowercase one.
+
+    Date Of Completion - August 26, 2026
+
+# 18 - nearlyLuckyNumber.cpp    110A
+    Petya loves lucky numbers. We all know that lucky numbers are the positive integers whose decimal representations contain only the lucky digits 4 and 7. For example, numbers 47, 744, 4 are lucky and 5, 17, 467 are not.
+
+    Unfortunately, not all numbers are lucky. Petya calls a number nearly lucky if the number of lucky digits in it is a lucky number. He wonders whether number n is a nearly lucky number.
+
+    Input
+        The only line contains an integer n (1 ≤ n ≤ 1018).
+
+        Please do not use the %lld specificator to read or write 64-bit numbers in С++. It is preferred to use the cin, cout streams or the %I64d specificator.
+
+    Output
+        Print on the single line "YES" if n is a nearly lucky number. Otherwise, print "NO" (without the quotes).
+
+    Date Of Completion - August 27, 2026
