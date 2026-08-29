@@ -264,3 +264,50 @@
         Print on the single line "YES" if n is a nearly lucky number. Otherwise, print "NO" (without the quotes).
 
     Date Of Completion - August 27, 2026
+
+# 19 - antonAndDanik.cpp    734A
+    Anton likes to play chess, and so does his friend Danik.
+
+    Once they have played n games in a row. For each game it's known who was the winner — Anton or Danik. None of the games ended with a tie.
+
+    Now Anton wonders, who won more games, he or Danik? Help him determine this.
+
+    Input
+        The first line of the input contains a single integer n (1 ≤ n ≤ 100 000) — the number of games played.
+
+        The second line contains a string s, consisting of n uppercase English letters 'A' and 'D' — the outcome of each of the games. The i-th character of the string is equal to 'A' if the Anton won the i-th game and 'D' if Danik won the i-th game.
+
+    Output
+        If Anton won more games than Danik, print "Anton" (without quotes) in the only line of the output.
+
+        If Danik won more games than Anton, print "Danik" (without quotes) in the only line of the output.
+
+        If Anton and Danik won the same number of games, print "Friendship" (without quotes).
+
+    Date Of Completion - August 29, 2026
+
+# 20 - translation.cpp    41A
+    The translation from the Berland language into the Birland language is not an easy task. Those languages are very similar: a Berlandish word differs from a Birlandish word with the same meaning a little: it is spelled (and pronounced) reversely. For example, a Berlandish word code corresponds to a Birlandish word edoc. However, making a mistake during the "translation" is easy. Vasya translated the word s from Berlandish into Birlandish as t. Help him: find out if he translated the word correctly.
+
+    Input
+        The first line contains word s, the second line contains word t. The words consist of lowercase Latin letters. The input data do not contain unnecessary spaces. The words are not empty and their lengths do not exceed 100 symbols.
+
+    Output
+        If the word t is a word s, written reversely, print YES, otherwise print NO.
+
+    Date Of Completion - August 29, 2026
+
+# 21 - vanyaAndFence.cpp    677A
+    Vanya and his friends are walking along the fence of height h and they do not want the guard to notice them. In order to achieve this the height of each of the friends should not exceed h. If the height of some person is greater than h he can bend down and then he surely won't be noticed by the guard. The height of the i-th person is equal to ai.
+
+    Consider the width of the person walking as usual to be equal to 1, while the width of the bent person is equal to 2. Friends want to talk to each other while walking, so they would like to walk in a single row. What is the minimum width of the road, such that friends can walk in a row and remain unattended by the guard?
+
+    Input
+        The first line of the input contains two integers n and h (1 ≤ n ≤ 1000, 1 ≤ h ≤ 1000) — the number of friends and the height of the fence, respectively.
+
+        The second line contains n integers ai (1 ≤ ai ≤ 2h), the i-th of them is equal to the height of the i-th person.
+
+    Output
+        Print a single integer — the minimum possible valid width of the road.
+
+    Date Of Completion - August 29, 2026
